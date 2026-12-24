@@ -2,6 +2,10 @@
 
 A 4-layer Bluetooth Low Energy plant monitor board, designed in KiCad.
 
+![Render of the Plant Monitor board](board.jpg)
+
+*Render. The light sensor is shown as the planned top-view part.*
+
 > **Known issue: the light sensor looks sideways.**
 > U6 uses the side-view VEML7700 (VEML7700-TR, JLC C504893) on a side-view footprint.
 > It should be the top-view version (VEML7700-TT, JLC C1850416), which also needs a new footprint.
