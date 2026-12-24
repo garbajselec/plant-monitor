@@ -530,30 +530,32 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Battery_Management:MCP73811T-420I-OT"
+		(symbol "Battery_Management:MCP73831-2-OT"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U3"
-				(at 9.398 -4.064 90)
+				(at -7.62 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "MCP73811T-420I-OT"
-				(at -8.89 -15.24 90)
+			(property "Value" "MCP73831-2-OT"
+				(at -6.858 -22.606 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
@@ -564,12 +566,13 @@
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
 					(justify left)
 				)
 			)
-			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf"
-				(at -6.35 6.35 0)
+			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf"
+				(at 0 -18.288 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -579,7 +582,7 @@
 					)
 				)
 			)
-			(property "Description" "Simple, Miniature Single-Cell, Fully Integrated Li-Ion / Li-Polymer Charge Management Controllers, 85mA/450mA, 4.2V, SOT23-5"
+			(property "Description" "Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -590,7 +593,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Lithium-Ion Battery Charger"
+			(property "ki_keywords" "battery charger lithium"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -612,7 +615,7 @@
 					)
 				)
 			)
-			(symbol "MCP73811T-420I-OT_0_1"
+			(symbol "MCP73831-2-OT_0_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -625,11 +628,11 @@
 					)
 				)
 			)
-			(symbol "MCP73811T-420I-OT_1_1"
-				(pin input line
+			(symbol "MCP73831-2-OT_1_1"
+				(pin tri_state line
 					(at -10.16 2.54 0)
 					(length 2.54)
-					(name "CE"
+					(name "STAT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -680,7 +683,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
 					(name "V_{DD}"
@@ -2870,6 +2873,12 @@
 		(uuid "0731b455-df5c-4625-997d-ff2bcc89c388")
 	)
 	(junction
+		(at 140.97 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ad372a1-688a-46d0-ab8a-6c7e07f08ef2")
+	)
+	(junction
 		(at 194.31 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2886,12 +2895,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4093fc5c-1470-4170-b8f5-39633f1f51a9")
-	)
-	(junction
-		(at 140.97 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4dcf3332-67d3-4fa8-8f7e-b312481f7b4f")
 	)
 	(junction
 		(at 68.58 68.58)
@@ -2948,16 +2951,16 @@
 		(uuid "af89480c-8698-48e5-9460-829609c9b465")
 	)
 	(junction
-		(at 109.22 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6641697-900a-4b68-a1b1-1706d0793fb6")
-	)
-	(junction
 		(at 115.57 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9b0816f-4374-4ad4-8df1-9bea77180540")
+	)
+	(junction
+		(at 109.22 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "deddc250-5ce9-4146-9562-ed84d433d555")
 	)
 	(no_connect
 		(at 46.99 133.35)
@@ -3044,16 +3047,6 @@
 			(type default)
 		)
 		(uuid "199e9e21-a9be-4fd5-a997-729cf0cf4f9f")
-	)
-	(wire
-		(pts
-			(xy 133.35 149.86) (xy 133.35 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c448adb-9f00-462b-b090-6b175951067a")
 	)
 	(wire
 		(pts
@@ -3237,16 +3230,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 149.86) (xy 128.27 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42b8ab0c-0233-4930-8657-7fd1b275f0e5")
-	)
-	(wire
-		(pts
 			(xy 109.22 77.47) (xy 109.22 82.55)
 		)
 		(stroke
@@ -3407,6 +3390,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 156.21) (xy 128.27 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "749ba8eb-7110-4eb9-9ee0-b50004bbbf33")
+	)
+	(wire
+		(pts
 			(xy 134.62 123.19) (xy 134.62 124.46)
 		)
 		(stroke
@@ -3514,6 +3507,16 @@
 			(type default)
 		)
 		(uuid "8d9b1468-2fdb-4e40-964d-c6d4ba79eb38")
+	)
+	(wire
+		(pts
+			(xy 133.35 149.86) (xy 133.35 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e1c3a34-f644-4dc9-8ee6-4d8b2f2f1c9a")
 	)
 	(wire
 		(pts
@@ -3654,16 +3657,6 @@
 			(type default)
 		)
 		(uuid "ab0c533d-7f07-4bdf-a718-e9cd8935141a")
-	)
-	(wire
-		(pts
-			(xy 124.46 156.21) (xy 128.27 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b331810a-55cf-4c9d-909f-8a11b355317c")
 	)
 	(wire
 		(pts
@@ -3814,6 +3807,16 @@
 			(type default)
 		)
 		(uuid "deda6bd7-0da5-482e-8b82-58d8e298d23d")
+	)
+	(wire
+		(pts
+			(xy 124.46 156.21) (xy 128.27 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5da84a9-c4ca-4143-a8c0-19fd9e369267")
 	)
 	(wire
 		(pts
@@ -3995,7 +3998,7 @@
 		)
 		(uuid "bf7c5bce-f03f-442e-84a9-2b59d4150a16")
 	)
-	(label "MCP_CE"
+	(label "MCP_STAT"
 		(at 124.46 156.21 0)
 		(effects
 			(font
@@ -4618,7 +4621,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Battery_Management:MCP73811T-420I-OT")
+		(lib_id "Battery_Management:MCP73831-2-OT")
 		(at 130.81 139.7 90)
 		(unit 1)
 		(body_style 1)
@@ -4629,23 +4632,25 @@
 		(dnp no)
 		(uuid "3bbd90c4-c806-400b-9d5c-dcb4762531e6")
 		(property "Reference" "U3"
-			(at 134.874 130.302 90)
+			(at 124.46 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "MCP73811T-420I-OT"
-			(at 146.05 148.59 90)
+		(property "Value" "MCP73831T-2ACI/OT"
+			(at 157.226 146.558 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
@@ -4656,12 +4661,13 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/22036b.pdf"
-			(at 124.46 146.05 0)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf"
+			(at 149.098 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4671,7 +4677,7 @@
 				)
 			)
 		)
-		(property "Description" "Simple, Miniature Single-Cell, Fully Integrated Li-Ion / Li-Polymer Charge Management Controllers, 85mA/450mA, 4.2V, SOT23-5"
+		(property "Description" "Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package"
 			(at 130.81 139.7 0)
 			(hide yes)
 			(show_name no)

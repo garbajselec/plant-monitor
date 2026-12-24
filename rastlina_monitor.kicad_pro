@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 2.3,
+          "width": 1.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -253,7 +253,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -537,7 +537,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "Manufacturing/",
+      "plot": "./",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -670,8 +670,16 @@
       "rastlina_monitor"
     ],
     [
-      "f57a36db-128a-4f3e-9ef5-23d48e0539ac",
-      "sensors"
+      "48ed1b0f-ce61-437f-b0c6-8a2cebf555a1",
+      "Power_Supply"
+    ],
+    [
+      "5ea662b8-706e-4b9d-8ee7-96248f14f864",
+      "MCU"
+    ],
+    [
+      "ef242557-2a00-4fb5-a4fb-c872539b55d3",
+      "Sensors"
     ]
   ],
   "text_variables": {},
