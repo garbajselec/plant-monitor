@@ -1,0 +1,13 @@
+# KiCad
+.history/
+_restore_backup_*/
+*-backups/
+~*.lck
+*.kicad_prl
+*.glb
+*_backup_*
+
+# STM32CubeIDE
+Debug/
+Release/
+.metadata/
